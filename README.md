@@ -6,8 +6,6 @@ Smart College Management and Student Collaboration Platform built with the MERN 
 
 - **Live App:** https://campus-connect-6t6z.onrender.com/
 
-*(Hosted on Render's free tier — if the app has been idle, the first load may take ~30–50 seconds to wake up.)*
-
 ### Demo Login Credentials
 
 | Role | Email | Password |
