@@ -2,6 +2,22 @@
 
 Smart College Management and Student Collaboration Platform built with the MERN stack (`MongoDB`, `Express.js`, `React`, `Node.js`) and `Socket.io`.
 
+## Live Demo
+
+- **Live App:** https://campus-connect-6t6z.onrender.com/
+
+*(Hosted on Render's free tier — if the app has been idle, the first load may take ~30–50 seconds to wake up.)*
+
+### Demo Login Credentials
+
+| Role | Email | Password |
+| :--- | :--- | :--- |
+| Admin | `admin@cc.edu` | `pass123` |
+| Faculty | `faculty@cc.edu` | `pass123` |
+| Student | `asha@cc.edu` | `pass123` |
+| Student | `rohan@cc.edu` | `pass123` |
+| Student | `priya@cc.edu` | `pass123` |
+
 ## Features
 
 - **Authentication & Role-Based Access:** Student self-registration, `bcrypt` password hashing, and 7-day JWT auth for `student`, `faculty`, and `admin` roles.
@@ -59,9 +75,4 @@ cd client
 npm install
 npm run dev
 ```
-Open `http://localhost:5173` in your browser.
-
-### Demo Accounts (Password: `pass123`)
-- **Admin:** `admin@cc.edu`
-- **Faculty:** `faculty@cc.edu`
-- **Students:** `asha@cc.edu`, `rohan@cc.edu`, `priya@cc.edu`
+Open `http://localhost:5173` in your browser and log in with any of the demo accounts listed above (or sign up as a new student).
